@@ -1,0 +1,41 @@
+.ui-select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  min-height: 44px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.ui-select-wrap:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: var(--focus-ring);
+}
+
+.ui-select__control {
+  width: 100%;
+  appearance: none;
+  border: none;
+  background: transparent;
+  padding: 0.65rem 2.4rem 0.65rem 0.85rem;
+  font-size: var(--text-base);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.ui-select__control:focus-visible {
+  box-shadow: none;
+}
+
+.ui-select__chevron {
+  position: absolute;
+  right: 0.75rem;
+  pointer-events: none;
+  color: var(--color-ink-muted);
+}
+
+.ui-field--error .ui-select-wrap {
+  border-color: var(--color-danger);
+}

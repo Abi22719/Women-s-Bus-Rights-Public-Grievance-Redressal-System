@@ -1,0 +1,28 @@
+# Python / Flask
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+instance/
+
+# Node / React / Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Logs & OS
+*.log
+backend/logs/
+backups/
+.DS_Store
+Thumbs.db

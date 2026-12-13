@@ -1,0 +1,43 @@
+{
+  "roles": [
+    { "id": "citizen", "label": "Passenger / Citizen", "labelTa": "பயணி / குடிமகள்" },
+    { "id": "officer", "label": "Transport Officer", "labelTa": "போக்குவரத்து அதிகாரி" },
+    { "id": "admin", "label": "System Administrator", "labelTa": "நிர்வாகி" }
+  ],
+  "complaintStatuses": [
+    { "id": "submitted", "label": "Submitted", "labelTa": "சமர்ப்பிக்கப்பட்டது", "tone": "info" },
+    { "id": "received", "label": "Received", "labelTa": "பெறப்பட்டது", "tone": "info" },
+    { "id": "under_review", "label": "Under Review", "labelTa": "பரிசீலனையில்", "tone": "warning" },
+    { "id": "assigned", "label": "Assigned to Officer", "labelTa": "அதிகாரி நியமிக்கப்பட்டார்", "tone": "accent" },
+    { "id": "investigation", "label": "Investigation in Progress", "labelTa": "விசாரணை நடைபெறுகிறது", "tone": "accent" },
+    { "id": "action_taken", "label": "Action Taken", "labelTa": "நடவடிக்கை எடுக்கப்பட்டது", "tone": "primary" },
+    { "id": "resolved", "label": "Resolved", "labelTa": "தீர்வு காணப்பட்டது", "tone": "success" },
+    { "id": "closed", "label": "Closed", "labelTa": "மூடப்பட்டது", "tone": "success" },
+    { "id": "rejected", "label": "Rejected", "labelTa": "நிராகரிக்கப்பட்டது", "tone": "danger" },
+    { "id": "urgent", "label": "Urgent Escalation", "labelTa": "அவசர நடவடிக்கை", "tone": "danger" }
+  ],
+  "complaintCategories": [
+    { "id": "bus_passed_without_stopping", "label": "Bus passed without stopping", "labelTa": "பேருந்து நிற்காமல் சென்றது" },
+    { "id": "driver_failed_to_stop", "label": "Driver failed to stop at a designated bus stop", "labelTa": "குறிப்பிட்ட பேருந்து நிறுத்தத்தில் ஓட்டுநர் நிறுத்தவில்லை" },
+    { "id": "refused_travel", "label": "Eligible woman passenger refused travel", "labelTa": "தகுதியான பெண் பயணிக்குப் பயணம் மறுக்கப்பட்டது" },
+    { "id": "bus_stop_negligence", "label": "Bus-stop-related negligence", "labelTa": "பேருந்து நிறுத்தம் தொடர்பான அலட்சியம்" },
+    { "id": "other_bus_issue", "label": "Other bus-service-related issue", "labelTa": "பிற பேருந்து சேவை தொடர்பான சிக்கல்" },
+    { "id": "seat_denial", "label": "Denied Women's Reserved Seat", "labelTa": "பெண்கள் ஒதுக்கீட்டு இருக்கை மறுப்பு" },
+    { "id": "free_bus_refusal", "label": "Zero-Ticket / Free Bus Pass Refusal", "labelTa": "இலவசப் பேருந்து பயணச் சீட்டு மறுப்பு" },
+    { "id": "harassment", "label": "Verbal or Physical Harassment", "labelTa": "வாய்மொழி அல்லது உடல் ரீதியான துன்புறுத்தல்" },
+    { "id": "bus_skip", "label": "Bus Failed to Stop for Women Passengers", "labelTa": "பெண்கள் நிறுத்தத்தில் பேருந்து நிற்காமை" },
+    { "id": "conductor_misconduct", "label": "Conductor / Driver Misconduct", "labelTa": "நடத்துநர் / ஓட்டுநர் தவறான நடத்தை" },
+    { "id": "safety_lighting", "label": "Poor Lighting / Unsafe Bus Stop", "labelTa": "பேருந்து நிறுத்த பாதுகாப்பு மற்றும் விளக்கு குறைபாடு" }
+  ],
+  "priorities": [
+    { "id": "low", "label": "Standard", "tone": "neutral" },
+    { "id": "medium", "label": "Elevated", "tone": "warning" },
+    { "id": "high", "label": "High Priority", "tone": "accent" },
+    { "id": "critical", "label": "Critical / Immediate", "tone": "danger" }
+  ],
+  "helplines": [
+    { "name": "Women Helpline", "nameTa": "பெண்கள் உதவி எண்", "number": "181" },
+    { "name": "Police Women Safety", "nameTa": "காவல் பெண்கள் பாதுகாப்பு", "number": "1091" },
+    { "name": "National Emergency", "nameTa": "தேசிய அவசர எண்", "number": "112" }
+  ]
+}

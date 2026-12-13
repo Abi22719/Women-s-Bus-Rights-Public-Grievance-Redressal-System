@@ -1,0 +1,209 @@
+.wizard-shell {
+  max-width: 920px;
+}
+
+.wizard-stepper {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+
+@media (min-width: 420px) {
+  .wizard-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .wizard-stepper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1120px) {
+  .wizard-stepper {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.wizard-step-pill {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: 48px;
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-ink-secondary);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.wizard-step-pill:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.wizard-step-pill--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary-active);
+}
+
+.wizard-step-pill--done {
+  border-color: var(--color-primary-border);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.wizard-step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-surface-muted);
+  color: var(--color-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.72rem;
+}
+
+.wizard-step-pill--active .wizard-step-num {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.wizard-step-pill--done .wizard-step-num {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.wizard-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.wizard-category-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.wizard-category-card:hover {
+  border-color: var(--color-primary-border);
+  background-color: var(--color-surface-muted);
+}
+
+.wizard-category-card--selected {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+}
+
+.wizard-category-card input {
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.wizard-evidence-drop {
+  border: 2px dashed var(--color-primary-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  background-color: var(--color-primary-soft);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.wizard-review-grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .wizard-review-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.wizard-review-dl {
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.wizard-review-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  font-size: var(--text-sm);
+  border-bottom: 1px dashed var(--color-border);
+  padding-bottom: 4px;
+}
+
+.wizard-review-row dt {
+  color: var(--color-ink-muted);
+  font-weight: 600;
+}
+
+.wizard-review-row dd {
+  margin: 0;
+  color: var(--color-ink);
+  font-weight: 700;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.wizard-nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.wizard-success-card {
+  border-top: 5px solid var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.wizard-tracking-box {
+  background-color: var(--color-primary-soft);
+  border: 1.5px solid var(--color-primary-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.wizard-tracking-code {
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: var(--color-primary-active);
+  letter-spacing: 0.03em;
+}

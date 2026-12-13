@@ -1,0 +1,25 @@
+[Unit]
+Description=Women's Bus Rights Portal Flask API (Gunicorn)
+After=network.target mysql.service
+Requires=mysql.service
+
+[Service]
+Type=notify
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/women-bus-rights/backend
+EnvironmentFile=/opt/women-bus-rights/backend/.env
+ExecStart=/opt/women-bus-rights/backend/.venv/bin/gunicorn \
+  --workers 4 \
+  --bind 127.0.0.1:5000 \
+  --timeout 60 \
+  --access-logfile /var/log/women-bus-rights/gunicorn-access.log \
+  --error-logfile /var/log/women-bus-rights/gunicorn-error.log \
+  wsgi:application
+Restart=always
+RestartSec=5
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
